@@ -2,6 +2,12 @@
 # Drop PDF files into assets/pdf/talks/ and set the `slides`/`poster` path below
 # to have a download button appear automatically on the talks page.
 list:
+  - conference: Conference on mathematical models for mixtures
+    type: Presentation
+    date: 2026-11
+    location: CIRM, Marseille, France
+    slides: # e.g. /assets/pdf/talks/cirm26-slides.pdf
+
   - conference: CANUM26 numerical analysis congress
     type: Presentation
     date: 2026-06
