@@ -38,36 +38,60 @@ In October 2026 I took part in [**Symbiose**](https://pariscience.fr/symbiose/),
 
 In 2026 I took part in **MT180** (Ma thèse en 180 secondes), the French edition of the international "three-minute thesis" competition, presenting my PhD research to a general, non-specialist audience. I made it all the way from the local round at IP Paris to the Île-de-France regional final, and then to the **national final** in France.
 
-<div class="row row-cols-1 row-cols-md-3 mt-3">
-  <div class="col mb-4">
-    <div class="card h-100">
-      <div class="card-body">
-        <h5 class="card-title">Local final — IP Paris</h5>
-        {% include video.liquid path="https://www.youtube.com/embed/fRnbJ0wlGRs?start=2234" class="img-fluid rounded z-depth-1" %}
-        <p class="card-text mt-2 text-muted"><small>My presentation starts at minute 37.</small></p>
-        <p class="card-text mt-2">
+<div class="card mt-3 mb-4">
+  <div class="card-body">
+    <h5 class="card-title">France national final</h5>
+    <div class="row">
+      <div class="col-md-6 mb-3">
+        <iframe src="https://www.youtube.com/embed/m6pO-VBFmUs" class="rounded z-depth-1" style="width: 100%; height: auto; aspect-ratio: 16 / 9;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen title="MT180 2026 — France national final"></iframe>
+      </div>
+      <div class="col-md-6 mb-3">
+        <div style="max-width: 85%; margin: 0 auto;">
+          {% include figure.liquid loading="lazy" path="assets/img/mt180-national-2026.jpg" class="img-fluid rounded z-depth-1" alt="Margherita Castellano presenting on stage in front of the MT180 logo at the national final" %}
+          <p class="text-muted text-end mt-1 mb-0"><small>Photo © Alexandre Sitter</small></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="card mb-4">
+  <div class="card-body">
+    <h5 class="card-title">Regional final — Île-de-France</h5>
+    <div class="row">
+      <div class="col-md-6 mb-3">
+        <iframe src="https://www.youtube.com/embed/vane2sHyEY8" class="rounded z-depth-1" style="width: 100%; height: auto; aspect-ratio: 16 / 9;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen title="MT180 2026 — Île-de-France regional final"></iframe>
+        <p class="card-text mt-2 mb-0">
+          <span class="badge rounded-pill bg-info text-dark">🏆 Audience Award</span>
+        </p>
+      </div>
+      <div class="col-md-6 mb-3">
+        <div style="max-width: 85%; margin: 0 auto;">
+          {% include figure.liquid loading="lazy" path="assets/img/mt180-idf-2026.jpg" class="img-fluid rounded z-depth-1" alt="Margherita Castellano smiling next to the MT180 logo at the Île-de-France regional final" %}
+          <p class="text-muted text-end mt-1 mb-0"><small>Photo © Angélique Gilson</small></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="card mb-4">
+  <div class="card-body">
+    <h5 class="card-title">Local final — IP Paris</h5>
+    <div class="row">
+      <div class="col-md-6 mb-3">
+        <iframe src="https://www.youtube.com/embed/fRnbJ0wlGRs?start=2234" class="rounded z-depth-1" style="width: 100%; height: auto; aspect-ratio: 16 / 9;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen title="MT180 2026 — IP Paris local final"></iframe>
+        <p class="card-text mt-2 mb-1 text-muted"><small>My presentation starts at minute 37.</small></p>
+        <p class="card-text mb-0">
           <span class="badge rounded-pill bg-warning text-dark">🏆 Jury's 1st Prize</span>
           <span class="badge rounded-pill bg-info text-dark">🏆 Audience Award</span>
         </p>
       </div>
-    </div>
-  </div>
-  <div class="col mb-4">
-    <div class="card h-100">
-      <div class="card-body">
-        <h5 class="card-title">Regional final — Île-de-France</h5>
-        {% include video.liquid path="https://www.youtube.com/embed/vane2sHyEY8" class="img-fluid rounded z-depth-1" %}
-        <p class="card-text mt-2">
-          <span class="badge rounded-pill bg-info text-dark">🏆 Audience Award</span>
-        </p>
-      </div>
-    </div>
-  </div>
-  <div class="col mb-4">
-    <div class="card h-100">
-      <div class="card-body">
-        <h5 class="card-title">National final</h5>
-        {% include video.liquid path="https://www.youtube.com/embed/m6pO-VBFmUs" class="img-fluid rounded z-depth-1" %}
+      <div class="col-md-6 mb-3" style="align-self: center;">
+        <div style="max-width: 85%; margin: 0 auto;">
+          {% include figure.liquid loading="lazy" path="assets/img/mt180-local-2026.jpg" class="img-fluid rounded z-depth-1" alt="Margherita Castellano holding the Jury's 1st Prize and Audience Award cheques next to the other two winners of the IP Paris local final" %}
+          <p class="text-muted text-end mt-1 mb-0"><small>Photo © Alain de Baudus</small></p>
+        </div>
       </div>
     </div>
   </div>
